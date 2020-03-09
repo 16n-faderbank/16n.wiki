@@ -4,6 +4,8 @@ The 16n by default is setup to transmit CCS 32-47 on midi channel 1, on both TRS
 
 The 16n configuration site can be found at 16n-faderbank.github.io/editor . You'll need to connect a 16n via USB, and then visit the site in a browser that supports WebMIDI. Currently, that probably means Google Chrome. Details of your 16n should appear on screen, and you can then adjust the configuration in the browser before transmitting it to your hardware. You may need to close any other applications accessing MIDI for (eg your DAW) for the editor to work correctly.
 
+Similarly, when you have finished editing your configuration, close the Chrome tab with the editor in before you re-open your DAW.
+
 ### USB MIDI
 
 Connect USB to computer or other USB host. By default, faders 1-16 transmit MIDI CC data on CCs 32-47, channel 1. This can be altered using the configuration site.
