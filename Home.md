@@ -16,7 +16,7 @@ Toggle switch allows you to swap between 'Arturia/Novation' (tip is current sour
 
 ## Give us a picture, then
 
-![](faderbank.jpg)
+![](https://github.com/16n-faderbank/16n/raw/master/faderbank.jpg)
 
 ## BOM
 
