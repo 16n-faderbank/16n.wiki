@@ -18,7 +18,9 @@ Pick the version for your OS. You just need the "Teensy Loader application".
 
 Run Teensy Loader. 
 
-Open the firmware hex file (eg from the [releases][releases] page) in Teensy Loader, either by dragging it on to the loader, or with File -> Open Hex File.
+Download a firmware hex file from the [Github releases page][releases]. You want the appropriate .hex file.
+
+Open the firmware hex file in Teensy Loader, either by dragging it on to the loader, or with File -> Open Hex File.
 
 Click the "Auto" button on the toolbar, so that the button is lit up green.
 
