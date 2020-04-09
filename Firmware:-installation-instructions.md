@@ -2,9 +2,9 @@ The recommended method for installing 16n firmware is to use Teensy Loader direc
 
 If you are using a standard 16n board, this should be fine. If you are using a faderbank with any circuit changes or custom firmware, there is no guarantee that official 16n firmwares will work out of the box; in that case, you should still compile your own firmware via Arduino. If you're not sure, speak to whoever built your 16n for you.
 
-**In particular, if your 16n has a Teensy LC in it (rather than a 3.2), this firmware will not work. Do not install it.**
+**Version 2.0.1 is compatible with both Teensy 3.2 and Teensy LC-based boards** 
 
-**Note that if you are upgrading to v2.0.0 from any version 1.3.x firmware, any configuration you have on the device will be erased. (It will be quick to reconfigure it once this is done). You acknowledge that by installing 2.0.0, that's going to happen.**
+Note that if you are upgrading to v2.x.x from any version 1.3.x firmware, **any configuration you have on the device will be erased.** (It will be quick to reconfigure it once this is done). You acknowledge that by installing 2.0.1, that's going to happen.
 
 At any point, you can of course download a 1.34 hex file from the [releases page][releases] to return to prior functionality, though you may still need to configure the device to your taste via your own Arduino config.
 
