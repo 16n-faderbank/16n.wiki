@@ -1,6 +1,6 @@
 **16n** is a bank of faders for controlling electronic musical instruments. It emits MIDI, control voltage (CV), and I2C data. It is open-source and ready for you to make, modify, or hack.
 
-It is currently at hardware version **1.34**, firmware version **2.0.1**
+It is currently at hardware version **1.34**, firmware version **2.0.1**. You can download latest versions from [the releases page](https://github.com/16n-faderbank/16n/releases), where you'll find firmware releases, as well as zipfiles of panels and hardware at the 1.34 release.
 
 The menu on the right --> has links to the user guide, BOM, and more.
 
