@@ -8,7 +8,7 @@ The menu on the right --> has links to the user guide, BOM, and more.
 
 - 16 60mm faders
 - sixteen CCs over USB-midi
-- sixten CCs over minijack midi (with switch to swap between standards)
+- sixteen CCs over minijack midi (with switch to swap between standards)
 - sixteen 0-5V CV output jacks, one per channel.
 - I2C: monome-style I2C protocol over TRS (tip is SDA, ring is SCL), works with Monome Teletype; also, I2C MASTER mode, works with monome Ansible, ER-301, TXo, etc (may require firmware patching or modification to connected device).
 
